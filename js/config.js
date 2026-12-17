@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
   email: "",                        // міндетті емес, мысалы: "student@example.com"
 
   // Telegram-бот (@BotFather арқылы жасалады), @ белгісінсіз
-  telegramBot: "",   // өз ботыңыздың атын жазыңыз (мысалы: "kinoalemi_inabat_bot"); бос болса, батырма көрсетілмейді
+  telegramBot: "kinoalemi_inabat_bot",   // бос болса, батырма көрсетілмейді
 
   // Google сервистері: «Жариялау / Publish to web» → embed сілтемесін қойыңыз.
   // Бос қалса, сайтта нұсқаулық көрсетіледі.
