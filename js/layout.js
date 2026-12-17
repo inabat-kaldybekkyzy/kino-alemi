@@ -111,8 +111,9 @@
   document.querySelectorAll(".lang-switch button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
   const kkTitle = document.title;
   document.addEventListener("langchange", () => {
-    document.getElementById("fAuthor").textContent = L(C.author);
-    document.getElementById("fAuthor2").textContent = L(C.author);
+    const names = C.authors.map(a => L(a)).join(", ");
+    document.getElementById("fAuthor").textContent = names;
+    document.getElementById("fAuthor2").textContent = names;
     document.getElementById("fUni").textContent = L(C.university);
     document.getElementById("fSchool").textContent = L(C.school);
     document.getElementById("fMajor").textContent = L(C.major);

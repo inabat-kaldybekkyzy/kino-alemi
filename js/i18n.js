@@ -21,7 +21,7 @@ window.STR = {
   f_about: { kk: "Фильмдер, актерлер, рейтингтер және AI құралдары туралы мультимедиалық оқу жобасы.", ru: "Мультимедийный учебный проект о фильмах, актёрах, рейтингах и AI-инструментах.", en: "A multimedia study project about films, actors, ratings and AI tools." },
   f_pages: { kk: "Беттер", ru: "Страницы", en: "Pages" },
   f_info: { kk: "Жоба туралы", ru: "О проекте", en: "Project" },
-  f_author: { kk: "Автор", ru: "Автор", en: "Author" },
+  f_author: { kk: "Авторлар", ru: "Авторы", en: "Authors" },
   f_subject: { kk: "Пән: АКТ (Ақпараттық-коммуникациялық технологиялар)", ru: "Дисциплина: ИКТ (Информационно-коммуникационные технологии)", en: "Course: ICT (Information and Communication Technologies)" },
   f_major: { kk: "Мамандық", ru: "Специальность", en: "Major" },
   f_rights: { kk: "Оқу жобасы. AI-контент белгіленген.", ru: "Учебный проект. AI-контент отмечен.", en: "Study project. AI content is labelled." },
