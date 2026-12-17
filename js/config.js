@@ -27,5 +27,5 @@ window.SITE_CONFIG = {
   googleSite: "",    // Google Sites немесе Wix жобасының сілтемесі
 
   // Жарияланған сайттың мекенжайы (QR-код үшін). Бос болса, ағымдағы URL алынады.
-  siteUrl: ""
+  siteUrl: "https://daniyarimanali-coder.github.io/kino-alemi/"
 };
