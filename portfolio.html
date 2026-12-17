@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портфолио — автор туралы</title>
+  <meta name="description" content="Жоба авторының портфолиосы: білімі, дағдылары, жетістіктері және жобадағы үлесі.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+</head>
+<body data-page="portfolio">
+<main id="main">
+  <section class="hero">
+    <div class="container profile">
+      <img src="img/avatar.svg" alt="Автордың аватары" width="200" height="200">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Жеке портфолио · резюме</p>
+        <h1 id="pName" style="font-size:clamp(1.8rem,4vw,2.6rem)"></h1>
+        <p class="lead" data-i18n="role">1-курс студенті · Мейрамхана ісі және мейманхана бизнесі. Медиа, кино, сервис мәдениеті және AI құралдарына қызығамын.</p>
+        <p class="muted" id="pUni"></p>
+        <div class="hero-actions"><a class="btn" href="contact.html" data-i18n="btn">Байланысу</a><a class="btn btn--ghost" href="#contribution" data-i18n="btn2">Жобадағы үлесім</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container grid grid-3">
+      <div class="card reveal">
+        <h3 data-i18n="edu_t">🎓 Білімі</h3>
+        <div data-i18n="edu">
+          <p><b>2025 – қазір</b><br>«Нархоз университеті», Гуманитарлық ғылымдар мектебі, Мейрамхана ісі және мейманхана бизнесі</p>
+          <p><b>2025</b><br>Жалпы орта білім, мектеп (аттестат)</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3 data-i18n="sk_t">🛠️ Дағдылары</h3>
+        <div id="skills"></div>
+      </div>
+      <div class="card reveal">
+        <h3 data-i18n="ach_t">🏆 Оқу жетістіктері</h3>
+        <ul data-i18n="ach">
+          <li>АКТ пәнінен веб-жоба: 5 беттен тұратын үштілді сайт</li>
+          <li>AI құралдарымен жұмыс: мәтін, сурет, видео, аудио</li>
+          <li>Google Workspace: Forms, Sheets, Slides</li>
+          <li>Ағылшын тілі: B1–B2 деңгей</li>
+        </ul>
+        <p class="muted small" data-i18n="ach_note">* Өз жетістіктеріңізбен ауыстырыңыз (сертификаттар, олимпиадалар, курстар).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contribution">
+    <div class="container">
+      <p class="eyebrow" data-i18n="c_eyebrow">Жобадағы үлес</p>
+      <h2 data-i18n="c_title">Мен не істедім?</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3 data-i18n="c1t">Атқарылған жұмыс</h3>
+          <ul data-i18n="c1">
+            <li>Тақырыпты таңдау, сайт картасын (5 бет) жобалау</li>
+            <li>HTML/CSS/JS арқылы беттерді жасау, адаптивті дизайн</li>
+            <li>AI-агент, чат-бот, динамикалық кесте және тест логикасы</li>
+            <li>Үштілді модуль (KK/RU/EN) және Light/Dark режимі</li>
+            <li>AI-сурет, AI-видео және AI-музыка дайындау</li>
+            <li>Google сервистерін енгізу, QR-код, GitHub Pages-те жариялау</li>
+            <li>Тестілеу, есеп пен презентация дайындау</li>
+          </ul>
+          <p class="muted small" data-i18n="team">Топтық жобада: әр қатысушының үлесін осы жерде бөлек көрсетіңіз.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="tl_t">Әзірлеу кезеңдері</h3>
+          <ol class="timeline" data-i18n="tl">
+            <li><b>1-кезең.</b> Талаптарды талдау, тақырыпты келісу, сайт картасы</li>
+            <li><b>2-кезең.</b> Дизайн: түстер, қаріп, компоненттер (Light/Dark)</li>
+            <li><b>3-кезең.</b> HTML-беттер мен ортақ header/footer</li>
+            <li><b>4-кезең.</b> Интерактив: агент, чат-бот, кесте, тест</li>
+            <li><b>5-кезең.</b> AI-мультимедиа: суреттер, видео, музыка</li>
+            <li><b>6-кезең.</b> Аударма, Google сервистері, QR, форма</li>
+            <li><b>7-кезең.</b> Тестілеу (компьютер + смартфон), жариялау</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <p class="eyebrow" data-i18n="ai_eyebrow">Академиялық адалдық</p>
+      <h2 data-i18n="ai_title">Қолданылған AI құралдары мен негізгі промпттар</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-i18n="th1" style="cursor:default">AI құралы</th><th data-i18n="th2" style="cursor:default">Не үшін</th><th data-i18n="th3" style="cursor:default">Негізгі промпт</th></tr></thead>
+          <tbody>
+            <tr><td>Claude (Anthropic)</td><td data-i18n="r1">Сайт коды, мәтін, аударма</td><td style="white-space:normal"><div class="prompt">«АКТ емтихан талаптарына сай "Медиа және кино әлемі" тақырыбында 5 беттен тұратын үштілді сайт жаса: AI-агент, чат-бот, динамикалық кесте, тест, Light/Dark режимі»</div></td></tr>
+            <tr><td>Claude (Anthropic)</td><td data-i18n="r2">AI-постерлер (SVG)</td><td style="white-space:normal"><div class="prompt">«Кино жанрларына арналған 6 минималистік постерді SVG форматында сал: үнсіз кино, дала эпосы, фантастика, нуар, анимация, фестиваль»</div></td></tr>
+            <tr><td>Claude + FFmpeg</td><td data-i18n="r3">AI-трейлер (видео)</td><td style="white-space:normal"><div class="prompt">«Постерлерден 30 секундтық трейлер сценарийін жаз және FFmpeg арқылы титрлері бар видео құрастыр»</div></td></tr>
+            <tr><td>Claude + Python</td><td data-i18n="r4">AI-музыка (аудио)</td><td style="white-space:normal"><div class="prompt">«Кинотеатр атмосферасындағы баяу эмбиент әуенді NumPy арқылы синтездейтін код жаз (Am–F–C–G аккордтары)»</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small" style="margin-top:.8rem" data-i18n="ai_note">AI ұсынған код пен мәтін тексеріліп, жобаға бейімделді. Қосымша құралдар қолданылса (Suno, HeyGen, Leonardo т.б.), осы кестеге қосыңыз.</p>
+    </div>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script>
+window.PAGE_TITLE = { kk: "Портфолио — автор туралы", ru: "Портфолио — об авторе", en: "Portfolio — about the author" };
+window.PAGES = {
+  ru: {
+    eyebrow: "Личное портфолио · резюме", role: "Студент 1 курса · Ресторанное дело и гостиничный бизнес. Интересуюсь медиа, кино, культурой сервиса и AI-инструментами.",
+    btn: "Связаться", btn2: "Мой вклад в проект",
+    edu_t: "🎓 Образование", edu: "<p><b>2025 – наст. время</b><br>Университет Нархоз, Школа гуманитарных наук, Ресторанное дело и гостиничный бизнес</p><p><b>2025</b><br>Общее среднее образование (аттестат)</p>",
+    sk_t: "🛠️ Навыки", ach_t: "🏆 Учебные достижения",
+    ach: "<li>Веб-проект по ИКТ: трёхъязычный сайт из 5 страниц</li><li>Работа с AI: текст, изображения, видео, аудио</li><li>Google Workspace: Forms, Sheets, Slides</li><li>Английский язык: B1–B2</li>",
+    ach_note: "* Замените своими достижениями (сертификаты, олимпиады, курсы).",
+    c_eyebrow: "Вклад в проект", c_title: "Что я сделала?", c1t: "Выполненная работа",
+    c1: "<li>Выбор темы и проектирование карты сайта (5 страниц)</li><li>Вёрстка HTML/CSS/JS, адаптивный дизайн</li><li>Логика AI-агента, чат-бота, динамической таблицы и теста</li><li>Трёхъязычный модуль (KK/RU/EN) и режим Light/Dark</li><li>Подготовка AI-изображений, AI-видео и AI-музыки</li><li>Интеграция сервисов Google, QR-код, публикация на GitHub Pages</li><li>Тестирование, отчёт и презентация</li>",
+    team: "В групповом проекте укажите здесь вклад каждого участника отдельно.",
+    tl_t: "Этапы разработки",
+    tl: "<li><b>Этап 1.</b> Анализ требований, согласование темы, карта сайта</li><li><b>Этап 2.</b> Дизайн: цвета, шрифт, компоненты (Light/Dark)</li><li><b>Этап 3.</b> HTML-страницы и общий header/footer</li><li><b>Этап 4.</b> Интерактив: агент, чат-бот, таблица, тест</li><li><b>Этап 5.</b> AI-мультимедиа: изображения, видео, музыка</li><li><b>Этап 6.</b> Перевод, сервисы Google, QR, форма</li><li><b>Этап 7.</b> Тестирование (ПК + смартфон), публикация</li>",
+    ai_eyebrow: "Академическая честность", ai_title: "Использованные AI-инструменты и основные промпты",
+    th1: "AI-инструмент", th2: "Для чего", th3: "Основной промпт", r1: "Код сайта, текст, перевод", r2: "AI-постеры (SVG)", r3: "AI-трейлер (видео)", r4: "AI-музыка (аудио)",
+    ai_note: "Код и тексты, предложенные AI, проверены и адаптированы. Если использованы другие инструменты (Suno, HeyGen, Leonardo и др.), добавьте их в таблицу."
+  },
+  en: {
+    eyebrow: "Personal portfolio · CV", role: "First-year student · Restaurant and Hotel Business. Interested in media, cinema, hospitality culture and AI tools.",
+    btn: "Get in touch", btn2: "My contribution",
+    edu_t: "🎓 Education", edu: "<p><b>2025 – present</b><br>Narxoz University, School of Humanities, Restaurant and Hotel Business</p><p><b>2025</b><br>Secondary school certificate</p>",
+    sk_t: "🛠️ Skills", ach_t: "🏆 Achievements",
+    ach: "<li>ICT web project: a 5-page trilingual website</li><li>Working with AI: text, images, video, audio</li><li>Google Workspace: Forms, Sheets, Slides</li><li>English: B1–B2</li>",
+    ach_note: "* Replace with your own achievements (certificates, olympiads, courses).",
+    c_eyebrow: "Contribution", c_title: "What did I do?", c1t: "Work completed",
+    c1: "<li>Chose the topic and designed the 5-page site map</li><li>Built pages in HTML/CSS/JS with responsive design</li><li>Logic for the AI agent, chatbot, dynamic table and quiz</li><li>Trilingual module (KK/RU/EN) and Light/Dark mode</li><li>Prepared AI images, AI video and AI music</li><li>Embedded Google services, QR code, published on GitHub Pages</li><li>Testing, report and presentation</li>",
+    team: "For a team project, list each member's contribution separately here.",
+    tl_t: "Development stages",
+    tl: "<li><b>Stage 1.</b> Requirements, topic approval, site map</li><li><b>Stage 2.</b> Design: colours, font, components (Light/Dark)</li><li><b>Stage 3.</b> HTML pages and shared header/footer</li><li><b>Stage 4.</b> Interactive: agent, chatbot, table, quiz</li><li><b>Stage 5.</b> AI multimedia: images, video, music</li><li><b>Stage 6.</b> Translation, Google services, QR, form</li><li><b>Stage 7.</b> Testing (desktop + phone), publishing</li>",
+    ai_eyebrow: "Academic integrity", ai_title: "AI tools used and key prompts",
+    th1: "AI tool", th2: "Purpose", th3: "Key prompt", r1: "Site code, text, translation", r2: "AI posters (SVG)", r3: "AI trailer (video)", r4: "AI music (audio)",
+    ai_note: "AI-suggested code and text were reviewed and adapted. If you used other tools (Suno, HeyGen, Leonardo, etc.), add them to this table."
+  }
+};
+</script>
+<script src="js/layout.js"></script>
+<script>
+(function () {
+  const C = SITE_CONFIG;
+  const SK = [["HTML / CSS", 80], ["JavaScript", 65], ["UI/UX, Figma", 70], ["AI tools", 85], ["Google Workspace", 80], ["Video / Audio", 60]];
+  document.getElementById("skills").innerHTML = SK.map(([n, v]) => `<div class="skill"><div class="skill-top"><span>${n}</span><span>${v}%</span></div><div class="skill-bar"><span style="width:${v}%"></span></div></div>`).join("");
+  document.addEventListener("langchange", () => {
+    document.getElementById("pName").textContent = L(C.author);
+    document.getElementById("pUni").textContent = L(C.university) + " · " + L(C.school);
+  });
+})();
+</script>
+</body>
+</html>
