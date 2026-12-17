@@ -109,7 +109,7 @@ window.PAGES = {
   const T = {
     role: { kk: "1-курс студенті", ru: "Студентка 1 курса", en: "First-year student" },
     edu: { kk: "Білімі", ru: "Образование", en: "Education" },
-    now: { kk: "2025 – қазір", ru: "2025 – наст. время", en: "2025 – present" },
+    now: { kk: "2026 – қазір", ru: "2026 – наст. время", en: "2026 – present" },
     school: { kk: "Жалпы орта білім (аттестат)", ru: "Общее среднее образование (аттестат)", en: "Secondary school certificate" },
     skills: { kk: "Дағдылары", ru: "Навыки", en: "Skills" },
     ach: { kk: "Оқу жетістіктері", ru: "Учебные достижения", en: "Achievements" },
@@ -162,7 +162,7 @@ window.PAGES = {
           <p class="muted">${esc(L(T.role))} · ${esc(L(C.major))}. ${esc(L(p.interest))}</p>
           <h3>🎓 ${esc(L(T.edu))}</h3>
           <p class="small"><b>${esc(L(T.now))}</b><br>${esc(L(C.university))}, ${esc(L(C.school))}, ${esc(L(C.major))}</p>
-          <p class="small"><b>2025</b><br>${esc(L(T.school))}</p>
+          <p class="small"><b>2026</b><br>${esc(L(T.school))}</p>
           <h3>🛠️ ${esc(L(T.skills))}</h3>
           ${p.skills.map(([n, v]) => `<div class="skill"><div class="skill-top"><span>${n}</span><span>${v}%</span></div><div class="skill-bar"><span style="width:${v}%"></span></div></div>`).join("")}
           <h3>🏆 ${esc(L(T.ach))}</h3>
