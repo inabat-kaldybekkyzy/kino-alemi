@@ -28,6 +28,7 @@ window.STR = {
   tg_title: { kk: "Telegram-бот", ru: "Telegram-бот", en: "Telegram bot" },
   tg_hello: { kk: "Сәлем! Мен «Кино әлемі» ботымын 🎬 Жанр жазсаңыз, фильм ұсынамын.", ru: "Привет! Я бот «Мир кино» 🎬 Напишите жанр — подскажу фильм.", en: "Hi! I'm the World of Cinema bot 🎬 Send me a genre and I'll suggest a film." },
   tg_cmds: { kk: "Командалар: /start, /top, /random, /genre комедия", ru: "Команды: /start, /top, /random, /genre комедия", en: "Commands: /start, /top, /random, /genre comedy" },
+  tg_demo: { kk: "Бұл терезе — Telegram-бот интерфейсінің үлгісі (демо). Бот коды: telegram-bot/bot.py.", ru: "Это окно — образец интерфейса Telegram-бота (демо). Код бота: telegram-bot/bot.py.", en: "This window is a sample of the Telegram bot interface (demo). Bot code: telegram-bot/bot.py." },
   tg_open: { kk: "Telegram-да ашу", ru: "Открыть в Telegram", en: "Open in Telegram" },
   tg_note: { kk: "Бот коды: telegram-bot/bot.py (токен .env файлында сақталады).", ru: "Код бота: telegram-bot/bot.py (токен хранится в .env).", en: "Bot code: telegram-bot/bot.py (token kept in .env)." }
 };

@@ -83,8 +83,8 @@
     <div class="tg-body">
       <div class="msg bot" data-str="tg_hello"></div>
       <div class="msg bot" data-str="tg_cmds"></div>
-      <a class="btn btn--sm" target="_blank" rel="noopener" href="https://t.me/${C.telegramBot}" data-str="tg_open"></a>
-      <p class="muted small" style="margin:0" data-str="tg_note"></p>
+      ${C.telegramBot ? `<a class="btn btn--sm" target="_blank" rel="noopener" href="https://t.me/${C.telegramBot}" data-str="tg_open"></a>` : ""}
+      <p class="muted small" style="margin:0" data-str="${C.telegramBot ? "tg_note" : "tg_demo"}"></p>
     </div>`;
   document.body.append(fab, panel);
   fab.addEventListener("click", () => panel.classList.toggle("open"));
