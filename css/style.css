@@ -323,3 +323,26 @@ tbody tr:hover { background: var(--surface-2); }
 a.chip { text-decoration: none; }
 .table-tools input, .table-tools select { height: 46px; }
 [hidden] { display: none !important; }
+
+/* Портфолио: авторлар */
+.people { margin-top: 2rem; align-items: start; }
+.person { padding: 0; overflow: hidden; }
+.person > img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--surface-2); }
+.person-body { padding: 1.3rem 1.4rem 1.5rem; }
+.person-body h2 { margin: 0 0 .3rem; font-size: 1.45rem; }
+.person-body h3 { margin: 1.1rem 0 .5rem; font-size: 1rem; }
+.person-body ul { padding-left: 1.1rem; margin: 0; }
+.who { display: flex; gap: .8rem; align-items: center; margin-bottom: .6rem; }
+.who img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: top; border: 3px solid var(--gold); }
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body { background: #fff !important; color: #111 !important; }
+  .skip, .site-header, .site-footer, .to-top, .tg-fab, .tg-panel, .no-print { display: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .hero, .section, .section--alt { background: #fff !important; padding: 8mm 0 !important; }
+  .card, .person, .table-wrap, tr { break-inside: avoid; }
+  .people { grid-template-columns: 1fr 1fr !important; }
+  .person > img { aspect-ratio: 4 / 4.2; }
+  * { box-shadow: none !important; }
+}
